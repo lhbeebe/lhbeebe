@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Liam 👋
 
-<!--
-**lhbeebe/lhbeebe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I hold a B.S. in Computer Science at Colorado State University (Dec 2026)
+after 5 years as an analytical chemist in GMP/ISO 17025 labs. I build software
+that turns messy scientific data into something people can trust.
 
-Here are some ideas to get you started:
+**Currently looking for:** software engineering roles in Denver/Boulder or remote.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured projects
+- **[LabQA Reporter](link)**: Python tool that applies QA rules to raw instrument data and generates flagged PDF reports
+- **[DNA Accessibility CNN](link)**: PyTorch model predicting chromatin accessibility from genomic sequence
+- **[Airport Management System](link)**: Full-stack Java/PostgreSQL app with JDBC and a Swing UI
+- **[Oh Hell Online](link)**: Networked multiplayer card game in Godot 4
+
+### Tech
+Python · Java · C++ · SQL/PostgreSQL · Flask · PyTorch · Git · Linux · Godot
+
+📫 [LinkedIn](link) · your.email@example.com
