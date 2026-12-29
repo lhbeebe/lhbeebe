@@ -15,4 +15,4 @@ that turns messy scientific data into something people can trust.
 ### Tech
 Python · Java · C++ · SQL/PostgreSQL · Flask · PyTorch · Git · Linux · Godot
 
-📫 [LinkedIn](https://www.linkedin.com/in/liam-beebe-082b4b35a/) · your.email@example.com
+📫 [LinkedIn](https://www.linkedin.com/in/liam-beebe-082b4b35a/) · liambeebe@yahoo.com
