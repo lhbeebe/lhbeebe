@@ -9,7 +9,7 @@ that turns messy scientific data into something people can trust.
 ### Featured projects
 - **[LabQA Reporter](link)**: Python tool that applies QA rules to raw instrument data and generates flagged PDF reports
 - **[DNA Accessibility CNN](link)**: PyTorch model predicting chromatin accessibility from genomic sequence
-- **[Airport Management System](link)**: Full-stack Java/PostgreSQL app with JDBC and a Swing UI
+- **[Airport Management System](https://github.com/lhbeebe/beebeair-airport-system)**: Full-stack Java/PostgreSQL app with JDBC and a Swing UI
 - **[Oh Hell Online](link)**: Networked multiplayer card game in Godot 4
 
 ### Tech
