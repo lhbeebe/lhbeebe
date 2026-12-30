@@ -8,6 +8,7 @@ that turns messy scientific data into something people can trust.
 
 ### Featured projects
 - **[LabQA Reporter](link)**: Python tool that applies QA rules to raw instrument data and generates flagged PDF reports
+- **[Trip Planner API](https://github.com/lhbeebe/trip-planner-api)**: Java REST backend for a team-built map app: city search, distance formulas, and TSP tour optimization with 2-opt
 - **[DNA Accessibility CNN](link)**: PyTorch model predicting chromatin accessibility from genomic sequence
 - **[Airport Management System](https://github.com/lhbeebe/beebeair-airport-system)**: Full-stack Java/PostgreSQL app with JDBC and a Swing UI
 - **[Oh Hell Online](link)**: Networked multiplayer card game in Godot 4
