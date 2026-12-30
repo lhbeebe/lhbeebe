@@ -14,6 +14,9 @@ that turns messy scientific data into something people can trust.
 - **[Oh Hell Online]**: Networked multiplayer card game in Godot 4
 
 ### Tech
-Python · Java · C++ · SQL/PostgreSQL · Flask · PyTorch · Git · Linux · Godot
+**Languages:** Java · Python · C++ · SQL · PL/pgSQL
+**Backend & data:** REST APIs · Spark Java · Flask · PostgreSQL · MariaDB · JDBC
+**ML:** PyTorch
+**Testing & tools:** JUnit · Mockito · Postman · Maven · Git · Linux · Godot
 
 📫 [LinkedIn](https://www.linkedin.com/in/liam-beebe-082b4b35a/) · liambeebe@yahoo.com
