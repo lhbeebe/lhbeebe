@@ -7,11 +7,11 @@ that turns messy scientific data into something people can trust.
 **Currently looking for:** software engineering roles in Denver/Boulder or remote.
 
 ### Featured projects
-- **[LabQA Reporter](link)**: Python tool that applies QA rules to raw instrument data and generates flagged PDF reports
+- **[LabQA Reporter]**: Python tool that applies QA rules to raw instrument data and generates flagged PDF reports
 - **[Trip Planner API](https://github.com/lhbeebe/trip-planner-api)**: Java REST backend for a team-built map app: city search, distance formulas, and TSP tour optimization with 2-opt
 - **[DNA Accessibility CNN](link)**: PyTorch model predicting chromatin accessibility from genomic sequence
 - **[Airport Management System](https://github.com/lhbeebe/beebeair-airport-system)**: Full-stack Java/PostgreSQL app with JDBC and a Swing UI
-- **[Oh Hell Online](link)**: Networked multiplayer card game in Godot 4
+- **[Oh Hell Online]**: Networked multiplayer card game in Godot 4
 
 ### Tech
 Python · Java · C++ · SQL/PostgreSQL · Flask · PyTorch · Git · Linux · Godot
