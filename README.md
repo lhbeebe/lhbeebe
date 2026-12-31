@@ -1,6 +1,6 @@
 # Hi, I'm Liam 👋
 
-I hold a B.S. in Computer Science at Colorado State University (Dec 2026)
+I hold a B.S. in Computer Science from Colorado State University (Dec 2026)
 after 5 years as an analytical chemist in GMP/ISO 17025 labs. I build software
 that turns messy scientific data into something people can trust.
 
